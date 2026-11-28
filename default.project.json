@@ -1,0 +1,14 @@
+{
+  "name": "Layered-UI-Clean-Roblox",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "LayeredUI": { "$path": "src" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "LayeredUIShowcase": { "$path": "examples/Showcase.client.luau" }
+      }
+    }
+  }
+}
